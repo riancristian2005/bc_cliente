@@ -1,0 +1,2 @@
+versao=14.1
+url=https://github.com/riancristian2005/bc_cliente/releases/download/v14.1/cliente.zip
